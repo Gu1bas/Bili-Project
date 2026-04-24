@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - BILI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header id="navBar">
+        <div>
+            <a href="home.html">
+                <img src="imagens/Logo.png" alt="LogoTipo" class="header-logo"> 
+            </a>
+        </div>
+        <nav>
+            <ul>
+            <li><a href="home.html">Início</a></li>
+            <li><a href="#secao-livros">Catálogo de Livros</a></li>
+            <li><a href="contato.html">Contato e Horários</a></li>
+        </ul>
+        </nav>
+    </header>
+
+    <main class="login-container">
+        <section class="login-box">
+            <h1>Acesse sua Conta</h1>
+            <p>Entre para gerenciar seus empréstimos e reservas.</p>
+
+            <form id="formLogin">
+                <div class="input-group">
+                    <label for="email">E-mail ou CPF</label>
+                    <input type="text" name="email" id="email" placeholder="Digite seu acesso" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="senha">Senha</label>
+                    <div class="senha-container">
+                        <input type="password" name="senha" id="senha" placeholder="Digite sua senha" required>
+                        <span id="btn-mostrar-senha" class="olhinho-icon">👁️</span>
+                    </div>
+                </div>
+
+                <div class="login-options">
+                    <label><input type="checkbox">Lembrar-me</label>
+                    <a href="#">Esqueci a senha</a>
+                </div>
+
+                <button type="submit" class="btn-login">Entrar na BILI</button>
+            </form>
+
+            <div class="login-footer-links">
+                <p>Ainda não tem cadastro? <a href="cadastro.html">Crie sua conta aqui</a></p>
+            </div>
+        </section>
+    </main>
+
+    <footer id="biblioteca-livre-footer">
+        <div class="footer-container">
+            <div class="footer-left">
+                Desenvolvido por Guilherme
+            </div>
+            <div class="footer-center">
+                <p>&copy; Biblioteca Livre 2025. Todos os direitos reservados.</p>
+                <div class="footer-links">
+                    <a href="#">Política de privacidade</a>
+                    <span> | </span>
+                    <a href="#">Configurações de privacidade</a>
+                </div>
+            </div>
+            <div class="footer-right">
+                <a href="#" class="contato-link">Contato</a>
+            </div>
+        </div>
+    </footer>
+</header> 
+    <script src="../login.js"></script>
+</body>
+</html>

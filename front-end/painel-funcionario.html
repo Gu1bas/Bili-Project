@@ -1,0 +1,111 @@
+<script>
+    if (localStorage.getItem('usuarioLogado') !== 'true') {
+        alert("Acesso negado! Por favor, faça login.");
+        window.location.href = 'login.html';
+    }
+</script>
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Painel do Funcionário - BILI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header id="navBar">
+<button id="btnSair">Sair do Painel</button>    
+</header>
+
+<main class="admin-container">
+    <h1>Painel de Gestão do Acervo</h1>
+
+    <section class="admin-section">
+        <h2><span class="icone-livro"></span> Adicionar Novo Título</h2>
+        <form id="formCadastroLivro" class="admin-form" enctype="multipart/form-data">
+            <div class="form-grid">
+                <div class="input-group">
+                    <label for="titulo">Título do Livro</label>
+                    <input type="text" id="titulo" name="titulo" placeholder="Ex: Harry Potter..." required>
+                </div>
+
+                <div class="input-group">
+                    <label for="capa">Capa do Livro (Imagem)</label>
+                    <input type="file" name="capa" id="capa" accept="image/*">
+                    <small>Formatos aceitos: JPG, PNG. Tamanho máx: 2MB</small>
+                </div>
+
+                <div class="input-group">
+                    <label for="autor">Autor</label>
+                    <input type="text" name="autor" id="autor" placeholder="Nome do autor" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="isbn">ISBN</label>
+                    <input type="text" name="isbn" id="isbn" placeholder="000-0000000000">
+                </div>
+                
+                <div class="input-group">
+                    <label for="categoria">Categoria/Gênero</label>
+                    <select name="categoria" id="categoria">
+                        <option value="ficcao">Ficção Científica</option>
+                        <option value="literatura">Literatura Brasileira</option>
+                        <option value="autoajuda">Autoajuda</option>
+                        <option value="Fantasia">Fantasia</option>
+                    </select>
+                </div>
+            </div>
+            <button type="submit" class="btn-cadastrar">Cadastrar Livros</button>
+        </form>
+    </section>
+
+    <section class="admin-section">
+        <h2><span class="icone-livro"></span>Atualizar Disponibilidade</h2>
+        <p>Busque o livro para alterar o status de empréstimo.</p>
+        
+        <table class="tabela-gestao">
+            <thead>
+                <tr>
+                    <th>Título</th>
+                    <th>Autor</th>
+                    <th>Status Atual</th>
+                    <th>Ação</th>
+                </tr>
+            </thead>
+            <tbody id="corpo-tabela-admin">
+                </tbody>
+        </table>
+    </section>
+</main>
+
+<footer id="biblioteca-livre-footer">
+        <div class="footer-container">
+            <div class="footer-left">
+                Desenvolvido por Arthur, Guilherme, Jean, Ian, João, Kalil
+            </div>
+            <div class="footer-center">
+                <p>&copy; Biblioteca Livre 2025. Todos os direitos reservados.</p>
+                <div class="footer-links">
+                    <a href="#">Política de privacidade</a>
+                    <span> | </span>
+                    <a href="#">Configurações de privacidade</a>
+                </div>
+            </div>
+            <div class="footer-right">
+                <a href="#" class="contato-link">Contato</a>
+            </div>
+        </div>
+    </footer>
+    
+    <script>
+    document.getElementById('btnSair').addEventListener('click', () => {
+        localStorage.removeItem('usuarioLogado'); // Limpa a permissão
+        window.location.href = 'login.html'; // Volta para o login
+    });
+</script>
+<script src="../cadastro.js"></script>
+<script src="../gestao-admin.js"></script>
+</body>
+</html>

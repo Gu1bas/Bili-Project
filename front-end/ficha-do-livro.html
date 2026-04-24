@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Título do Livro - Ficha Detalhada</title>
+    <link rel="stylesheet" href="style.css">
+    </head>
+<body>
+    
+    <header id="navBar">
+     <div>
+        <a href="home.html">
+            <img src="imagens/Logo.png" alt="LogoTipo" class="header-logo">
+        </a>
+     </div>
+
+     <nav>
+        <ul>
+            <li><a href="home.html">Início</a></li>
+            <li><a href="home.html#secao-livros">Catálogo de Livros</a></li>
+            <li><a href="contato.html">Contato e Horários</a></li>
+            <li><a href="login.html">Entrar</a></li>
+        </ul>
+     </nav>
+
+     <form action="catalogo.html" method="get">
+        <input type="text" name="busca" placeholder="Buscar por título, autor ou palavra-chave...">
+        <button type="submit">Buscar</button>
+     </form>
+
+</header>   
+
+    <main class="ficha-livro-main">
+        
+        <article class="detalhes-livro">
+
+            <div class="bloco-visual">
+                <div class="capa-grande">
+                    <img id="detalhe-capa" alt="Capa do Livro">
+                </div>
+                
+                <div class="status-box">
+                    <h3>Status Atual</h3>
+                    <p id="detalhe-status" class="disponibilidade">Carregando status...</p> 
+                    </div>
+            </div>
+
+            <div class="bloco-info">
+                <h1 id="detalhe-titulo">Carregando título...</h1>
+                <p id="detalhe-autor" class="autor">Autor: </p>
+                <p id="detalhe-isbn" class="isbn">ISBN: </p>
+                <hr>
+
+                <h2>Sinopse</h2>
+                <p id="detalhe-sinopse">Carregando descrição do livro...</p>
+                
+                <h2>Detalhes Adicionais</h2>
+                <ul>
+                    <li><strong>Gênero:</strong> <span id="detalhe-genero"></span></li>
+                    <li><strong>Páginas:</strong> <span id="detalhe-paginas"></span></li>
+                    <li><strong>Ano de Publicação:</strong> <span id="detalhe-ano"></span></li>
+                    <li></li>
+                </ul>
+            </div>
+            
+        </article>
+    </main>
+    
+    <footer id="biblioteca-livre-footer">
+        <div class="footer-container">
+            <div class="footer-left">
+                Desenvolvido por Guilherme
+            </div>
+            <div class="footer-center">
+                <p>&copy; Biblioteca Livre 2025. Todos os direitos reservados.</p>
+                <div class="footer-links">
+                    <a href="#">Política de privacidade</a>
+                    <span> | </span>
+                    <a href="#">Configurações de privacidade</a>
+                </div>
+            </div>
+            <div class="footer-right">
+                <a href="#" class="contato-link">Contato</a>
+            </div>
+        </div>
+    </footer>
+    
+    <script src="../ficha-livro.js"></script>
+    </body>
+</html>

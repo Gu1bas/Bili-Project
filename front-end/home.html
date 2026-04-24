@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biblioteca Livre home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+<header id="navBar">
+     <div>
+        <a href="home.html">
+            <img src="imagens/Logo.png" alt="LogoTipo" class="header-logo">
+        </a>
+     </div>
+
+     <nav>
+        <ul>
+            <li><a href="home.html">Início</a></li>
+            <li><a href="#secao-livros">Catálogo de Livros</a></li>
+            <li><a href="contato.html">Contato e Horários</a></li>
+            <li><a href="login.html">Entrar👤</a></li>
+        </ul>
+     </nav>
+
+</header> 
+
+<section class="carrossel-destaque">
+    <h2>Destaques da Biblioteca Livre</h2>
+
+    <div class="slider-wrapper">
+
+        <div class="slider-container">
+
+            <div class="slide">
+                <img src="imagens/BannerBibliotecaCandidoDeAbreu.png" alt="Foto da Biblioteca">
+                <div class="legenda">
+                    <h3>Bem-vindo à BILI - Biblioteca Livre</h3>
+                    <p>Nosso objetivo é digitalizar e dar visibilidade ao acervo físico, conectando você à comunidade de leitores.</p>
+                    <a href="catalogo.html" class="cta-slide">Ver Catálogo Completo</a>
+                </div>
+            </div>
+
+            <div class="slide">
+                <img src="imagens/BannerLivro.png" alt="Foto de um evento ou novo livro no acervo">
+                <div class="legenda">
+                    <h3>Acesse todo o nosso Acervo online!</h3>
+                    <p>Busque livros por título, autor ou palavra-chave e confira se o item está "Disponível" ou "Emprestado" antes de nos visitar.</p>
+                    <a href="contato.html" class="cta-slide">Ver no Mapa</a>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+    
+    <button class="controle-slide" id="anterior"><</button>
+    <button class="controle-slide" id="proximo">></button>
+
+</section>
+
+<section class="conteudo-principal-livros" id="secao-livros">
+
+    <div class="busca-interna-container">
+        <h2>O que você deseja ler hoje?</h2>
+        <form id="formBuscaInterna" class="busca-interna">
+            <input type="text" id="inputBuscaInterna" placeholder="Pesquise por título ou autor...">
+            <button type="submit">🔍 Buscar no Acervo</button>
+        </form>
+    </div>
+    
+    <div class="categoria-livros">
+        <h2>Acervo Digital (Adicionados Recentemente)</h2>
+        <div id="container-livros" class="lista-livros">
+            </div>
+    </div>
+        
+        <div class="categoria-livros">
+            <h2>Novidades 2026</h2>
+            <div class="lista-livros">
+            
+            <article class="card-livro">
+                <a href="ficha-do-livro.html">
+                    <div class="capa-placeholder">
+                        <img src="imagens/HarryPotterEACameraSecreta.jpg" alt="Capa do Livro: Nome do Livro">
+                        <span class="icone-livro">📖</span> 
+                    </div>
+                    
+                    <p class="titulo-livro">Harry Potter e a Câmera Secreta</p>
+                </a>
+            </article>
+            
+            <article class="card-livro">
+                <a href="ficha-do-livro.html">
+                    <div class="capa-placeholder">
+                        <img src="imagens/HarryPotterEAPedraFilosofal.jpg" alt="Capa do Livro: Nome do Livro">
+                        <span class="icone-livro">📖</span> 
+                    </div>
+
+                    <p class="titulo-livro">Harry Potter e a Pedra Filosofal</p>
+                </a>
+            </article>
+
+            <article class="card-livro">
+                <a href="ficha-do-livro.html">
+                    <div class="capa-placeholder">
+                        <img src="imagens/HarryPotterEOPrisioneiroDeAzkaban.jpg" alt="Capa do Livro: Nome do Livro">
+                        <span class="icone-livro">📖</span> 
+                    </div>
+                    
+                    <p class="titulo-livro">Harry Potter e o prisioneiro de Azkaban</p>
+                </a>
+            </article>
+
+            <article class="card-livro">
+                <a href="ficha-do-livro.html">
+                    <div class="capa-placeholder">
+                        <img src="imagens/OLadraoDeRaios.jpg" alt="Capa do Livro: Nome do Livro">
+                        <span class="icone-livro">📖</span> 
+                    </div>
+                    
+                    <p class="titulo-livro">O ladrão de raios</p>
+                </a>
+            </article>
+
+            <article class="card-livro">
+                <a href="ficha-do-livro.html">
+                    <div class="capa-placeholder">
+                        <img src="imagens/OMeninoQueDescobriuOVento.jpg" alt="Capa do Livro: Nome do Livro">
+                        <span class="icone-livro">📖</span> 
+                    </div>
+                    
+                    <p class="titulo-livro">O menino que descobriu o vento</p>
+                </a>
+            </article>
+
+            <article class="card-livro">
+                <a href="ficha-do-livro.html">
+                    <div class="capa-placeholder">
+                        <img src="imagens/Extraordinario.jpg" alt="Capa do Livro: Nome do Livro">
+                        <span class="icone-livro">📖</span> 
+                    </div>
+                    
+                    <p class="titulo-livro">Extraordinário</p>
+                </a>
+            </article>
+            </div> 
+        </div>
+        <div class="categoria-livros">
+        <h2>Livros de Ficção científica</h2>
+        
+        <div class="lista-livros">
+            
+            <article class="card-livro">
+                <a href="ficha-do-livro.html">
+                    <div class="capa-placeholder">
+                        <img src="imagens/Duna.jpg" alt="Capa do Livro: Nome do Livro">
+                        <span class="icone-livro">📖</span> 
+                    </div>
+                    
+                    <p class="titulo-livro">Duna</p>
+                </a>
+            </article>
+
+            <article class="card-livro">
+                <a href="ficha-do-livro.html">
+                    <div class="capa-placeholder">
+                        <img src="imagens/AdmirávelMundoNovo.jpg" alt="Capa do Livro: Nome do Livro">
+                        <span class="icone-livro">📖</span> 
+                    </div>
+                    
+                    <p class="titulo-livro">Admirável Mundo Novo</p>
+                </a>
+            </article>
+            
+            <article class="card-livro">
+                <a href="ficha-do-livro.html">
+                    <div class="capa-placeholder">
+                        <img src="imagens/Neuromancer.jpg" alt="Capa do Livro: Nome do Livro">
+                        <span class="icone-livro">📖</span> 
+                    </div>
+                    
+                    <p class="titulo-livro">Neuromancer</p>
+                </a>
+            </article>
+
+            <article class="card-livro">
+                <a href="ficha-do-livro.html">
+                    <div class="capa-placeholder">
+                        <img src="imagens/Eu,Robo.jpg" alt="Capa do Livro: Nome do Livro">
+                        <span class="icone-livro">📖</span> 
+                    </div>
+                    
+                    <p class="titulo-livro">Eu,Robô</p>
+                </a>
+            </article>
+        </div> 
+
+        <h2>Literatura Brasileira (Clássicos e Modernos) 🇧🇷</h2>
+
+        <div class="lista-livros">
+
+            <article class="card-livro">
+                <a href="ficha-do-livro.html">
+                    <div class="capa-placeholder">
+                        <img src="imagens/DomCasmurro.jpg" alt="Capa do Livro: Nome do Livro">
+                        <span class="icone-livro">📖</span> 
+                    </div>
+                    
+                    <p class="titulo-livro">Dom Casmurro</p>
+                </a>
+            </article>
+
+            <article class="card-livro">
+                <a href="ficha-do-livro.html">
+                    <div class="capa-placeholder">
+                        <img src="imagens/VidasSecas.jpg" alt="Capa do Livro: Nome do Livro">
+                        <span class="icone-livro">📖</span> 
+                    </div>
+                    
+                    <p class="titulo-livro">Vidas Secas</p>
+                </a>
+            </article>
+
+            <article class="card-livro">
+                <a href="ficha-do-livro.html">
+                    <div class="capa-placeholder">
+                        <img src="imagens/QuartoDeDespejo.jpg" alt="Capa do Livro: Nome do Livro">
+                        <span class="icone-livro">📖</span> 
+                    </div>
+                    
+                    <p class="titulo-livro">Quarto de Despejo</p>
+                </a>
+            </article>
+        </div>
+
+        <h2>Autoajuda e Desenvolvimento Pessoal</h2>
+
+        <div class="lista-livros">
+
+            <article class="card-livro">
+                <a href="ficha-do-livro.html">
+                    <div class="capa-placeholder">
+                        <img src="imagens/HabitosAtomicos.jpg" alt="Capa do Livro: Nome do Livro">
+                        <span class="icone-livro">📖</span> 
+                    </div>
+                    
+                    <p class="titulo-livro">Hábitos Atômicos</p>
+                </a>
+            </article>
+
+            <article class="card-livro">
+                <a href="ficha-do-livro.html">
+                    <div class="capa-placeholder">
+                        <img src="imagens/OPoderDoHabito.jpg" alt="Capa do Livro: Nome do Livro">
+                        <span class="icone-livro">📖</span> 
+                    </div>
+                    
+                    <p class="titulo-livro">O poder do Hábito</p>
+                </a>
+            </article>
+
+            <article class="card-livro">
+                <a href="ficha-do-livro.html">
+                    <div class="capa-placeholder">
+                        <img src="imagens/OPoderDoSubconsciente.jpg" alt="Capa do Livro: Nome do Livro">
+                        <span class="icone-livro">📖</span> 
+                    </div>
+                    
+                    <p class="titulo-livro">O poder do Subconsciente</p>
+                </a>
+            </article>
+        </div>
+    </div> 
+    </section>
+</section>
+
+<footer id="biblioteca-livre-footer">
+        <div class="footer-container">
+            <div class="footer-left">
+                Desenvolvido por Guilherme
+            </div>
+            <div class="footer-center">
+                <p>&copy; Biblioteca Livre 2025. Todos os direitos reservados.</p>
+                <div class="footer-links">
+                    <a href="#">Política de privacidade</a>
+                    <span> | </span>
+                    <a href="#">Configurações de privacidade</a>
+                </div>
+            </div>
+            <div class="footer-right">
+                <a href="#" class="contato-link">Contato</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="Banner.js"></script>
+    <script src="../exibir-livros.js"></script>
+</body>
+</html>
